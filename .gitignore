@@ -1,0 +1,22 @@
+# Archivos internos / no parte del sitio publicado
+Leeme.txt
+
+# Imágenes de prueba no usadas por el sitio (las fotos se sirven desde Unsplash)
+assets/
+
+# Artefactos de verificación con navegador
+.playwright-mcp/
+*-full.jpeg
+verif-*.jpeg
+mob-*.jpeg
+v-*.jpeg
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Dependencias (por si en el futuro se añade un build)
+node_modules/
+dist/
